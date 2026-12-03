@@ -103,11 +103,11 @@ Typed, zero-dependency toolkit for headless WordPress front ends: REST client, S
 
 Recently shipped:
 
+- [chore(deps): Bump @types/node from 26.6.6 to 26.6.11](https://github.com/numankhan4/wp-headless-kit/pull/104) — 2026-12-03
+- [chore(deps): Bump @biomejs/biome from 2.6.8 to 2.6.9](https://github.com/numankhan4/wp-headless-kit/pull/103) — 2026-12-03
 - [chore(deps): Bump prettier from 3.9.10 to 3.10.1](https://github.com/numankhan4/wp-headless-kit/pull/99) — 2026-11-18
 - [chore(deps): Bump @biomejs/biome from 2.6.6 to 2.6.8](https://github.com/numankhan4/wp-headless-kit/pull/98) — 2026-11-18
 - [feat(blocks): add core/embed renderer with lite YouTube/Vimeo](https://github.com/numankhan4/wp-headless-kit/pull/92) — 2026-11-17
-- [feat(blocks): add safe core/image renderer](https://github.com/numankhan4/wp-headless-kit/pull/91) — 2026-11-14
-- [chore(deps): Bump @biomejs/biome from 2.6.4 to 2.6.6](https://github.com/numankhan4/wp-headless-kit/pull/90) — 2026-11-11
 
 #### [rag-starter](https://github.com/numankhan4/rag-starter) · ⭐ 0
 
@@ -121,7 +121,7 @@ Recently shipped:
 - [chore(deps): Bump @types/node from 22.20.5 to 22.20.7 in /frontend](https://github.com/numankhan4/rag-starter/pull/61) — 2026-12-02
 - [chore(deps): Update pydantic requirement from >=2.14.3 to >=2.14.4 in /backend](https://github.com/numankhan4/rag-starter/pull/59) — 2026-11-25
 
-<sub>Updated 2026-12-02</sub>
+<sub>Updated 2026-12-03</sub>
 <!-- BUILDING:END -->
 
 ## GitHub Activity
