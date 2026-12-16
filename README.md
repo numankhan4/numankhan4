@@ -115,13 +115,13 @@ FastAPI + Next.js RAG starter: ingest documents, retrieve chunks, answer with ci
 
 Recently shipped:
 
+- [chore(deps): Bump next from 16.5.0 to 16.5.1 in /frontend](https://github.com/numankhan4/rag-starter/pull/70) — 2026-12-16
+- [chore(deps): Update ruff requirement from >=0.17.6 to >=0.17.7 in /backend](https://github.com/numankhan4/rag-starter/pull/68) — 2026-12-16
+- [chore(deps): Bump @types/node from 22.20.7 to 22.20.8 in /frontend](https://github.com/numankhan4/rag-starter/pull/67) — 2026-12-16
 - [chore(deps): Bump next from 16.4.6 to 16.5.0 in /frontend](https://github.com/numankhan4/rag-starter/pull/66) — 2026-12-09
 - [chore(deps): Update ruff requirement from >=0.17.5 to >=0.17.6 in /backend](https://github.com/numankhan4/rag-starter/pull/64) — 2026-12-02
-- [chore(deps): Update httpx requirement from >=0.28.1 to >=0.29.0 in /backend](https://github.com/numankhan4/rag-starter/pull/63) — 2026-12-02
-- [chore(deps): Bump @types/react from 19.3.0 to 19.3.3 in /frontend](https://github.com/numankhan4/rag-starter/pull/62) — 2026-12-02
-- [chore(deps): Bump @types/node from 22.20.5 to 22.20.7 in /frontend](https://github.com/numankhan4/rag-starter/pull/61) — 2026-12-02
 
-<sub>Updated 2026-12-15</sub>
+<sub>Updated 2026-12-16</sub>
 <!-- BUILDING:END -->
 
 ## GitHub Activity
