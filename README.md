@@ -103,11 +103,11 @@ Typed, zero-dependency toolkit for headless WordPress front ends: REST client, S
 
 Recently shipped:
 
+- [chore(deps): Bump @types/node from 26.6.11 to 26.6.12](https://github.com/numankhan4/wp-headless-kit/pull/115) — 2026-12-16
+- [chore(deps): Bump @biomejs/biome from 2.6.10 to 2.6.11](https://github.com/numankhan4/wp-headless-kit/pull/114) — 2026-12-16
 - [chore(deps): Bump prettier from 3.10.1 to 3.10.2](https://github.com/numankhan4/wp-headless-kit/pull/109) — 2026-12-09
 - [chore(deps): Bump @biomejs/biome from 2.6.9 to 2.6.10](https://github.com/numankhan4/wp-headless-kit/pull/108) — 2026-12-09
 - [chore(deps): Bump @types/node from 26.6.6 to 26.6.11](https://github.com/numankhan4/wp-headless-kit/pull/104) — 2026-12-03
-- [chore(deps): Bump @biomejs/biome from 2.6.8 to 2.6.9](https://github.com/numankhan4/wp-headless-kit/pull/103) — 2026-12-03
-- [chore(deps): Bump prettier from 3.9.10 to 3.10.1](https://github.com/numankhan4/wp-headless-kit/pull/99) — 2026-11-18
 
 #### [rag-starter](https://github.com/numankhan4/rag-starter) · ⭐ 0
 
