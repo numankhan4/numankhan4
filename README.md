@@ -103,11 +103,11 @@ Typed, zero-dependency toolkit for headless WordPress front ends: REST client, S
 
 Recently shipped:
 
+- [chore(deps): Bump typescript from 7.0.2 to 7.1.2](https://github.com/numankhan4/wp-headless-kit/pull/119) — 2026-12-23
+- [chore(deps): Bump prettier from 3.10.2 to 3.10.3](https://github.com/numankhan4/wp-headless-kit/pull/118) — 2026-12-23
 - [chore(deps): Bump @types/node from 26.6.11 to 26.6.12](https://github.com/numankhan4/wp-headless-kit/pull/115) — 2026-12-16
 - [chore(deps): Bump @biomejs/biome from 2.6.10 to 2.6.11](https://github.com/numankhan4/wp-headless-kit/pull/114) — 2026-12-16
 - [chore(deps): Bump prettier from 3.10.1 to 3.10.2](https://github.com/numankhan4/wp-headless-kit/pull/109) — 2026-12-09
-- [chore(deps): Bump @biomejs/biome from 2.6.9 to 2.6.10](https://github.com/numankhan4/wp-headless-kit/pull/108) — 2026-12-09
-- [chore(deps): Bump @types/node from 26.6.6 to 26.6.11](https://github.com/numankhan4/wp-headless-kit/pull/104) — 2026-12-03
 
 #### [rag-starter](https://github.com/numankhan4/rag-starter) · ⭐ 0
 
@@ -115,13 +115,13 @@ FastAPI + Next.js RAG starter: ingest documents, retrieve chunks, answer with ci
 
 Recently shipped:
 
+- [chore(deps): Update ruff requirement from >=0.17.7 to >=0.17.8 in /backend](https://github.com/numankhan4/rag-starter/pull/74) — 2026-12-23
+- [chore(deps): Bump @types/react from 19.3.3 to 19.3.4 in /frontend](https://github.com/numankhan4/rag-starter/pull/73) — 2026-12-23
+- [chore(deps): Bump next from 16.5.1 to 16.5.3 in /frontend](https://github.com/numankhan4/rag-starter/pull/72) — 2026-12-23
 - [chore(deps): Bump next from 16.5.0 to 16.5.1 in /frontend](https://github.com/numankhan4/rag-starter/pull/70) — 2026-12-16
 - [chore(deps): Update ruff requirement from >=0.17.6 to >=0.17.7 in /backend](https://github.com/numankhan4/rag-starter/pull/68) — 2026-12-16
-- [chore(deps): Bump @types/node from 22.20.7 to 22.20.8 in /frontend](https://github.com/numankhan4/rag-starter/pull/67) — 2026-12-16
-- [chore(deps): Bump next from 16.4.6 to 16.5.0 in /frontend](https://github.com/numankhan4/rag-starter/pull/66) — 2026-12-09
-- [chore(deps): Update ruff requirement from >=0.17.5 to >=0.17.6 in /backend](https://github.com/numankhan4/rag-starter/pull/64) — 2026-12-02
 
-<sub>Updated 2026-12-22</sub>
+<sub>Updated 2026-12-23</sub>
 <!-- BUILDING:END -->
 
 ## GitHub Activity
